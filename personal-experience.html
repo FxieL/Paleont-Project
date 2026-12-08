@@ -7,8 +7,25 @@
 <div class="facts"><div class="fact"><div class="fact-label">01 · EXPERIENCE</div><div class="fact-value">Apa yang kamu alami?</div></div><div class="fact"><div class="fact-label">02 · OBSERVATION</div><div class="fact-value">Apa yang kamu lihat?</div></div><div class="fact"><div class="fact-label">03 · RESEARCH</div><div class="fact-value">Apa kata sains?</div></div><div class="fact"><div class="fact-label">04 · REFLECTION</div><div class="fact-value">Apa maknanya bagimu?</div></div></div>
 <section class="section"><div class="section-head"><span class="section-num">CARA MENGGUNAKAN</span><h2>Satu momen, satu cerita</h2></div><p>Setiap pengalaman bisa menjadi satu halaman tersendiri. Tidak harus selalu tentang dinosaurus atau fosil. Yang penting ada sesuatu yang membuatmu penasaran dan ingin dipahami lebih dalam.</p><div class="debate"><h3>Alur sederhana</h3><p><strong>1. Tangkap momennya:</strong> simpan foto, lokasi, tanggal, dan konteks.</p><p><strong>2. Catat pengamatan:</strong> tulis apa yang terlihat atau terdengar tanpa buru-buru menyimpulkan.</p><p><strong>3. Teliti:</strong> cari tahu nama objek, latar ilmiah, sejarah, atau konteksnya. Simpan sumber yang digunakan.</p><p><strong>4. Refleksikan:</strong> tulis apa yang berubah dalam pemahamanmu atau kenapa momen itu berkesan.</p></div></section>
 <section class="section"><div class="section-head"><span class="section-num">JURNAL</span><h2>Catatan pengalaman</h2></div><div class="cards">
+<a class="entry-card" href="personal-experience-fossil-tokyo.html" style="padding:0;overflow:hidden"><img data-heic-src="images/Fosil%20Pribadi/IMG_3446.HEIC" alt="Kenangan kunjungan ke Fossil Emporium & Museum TOKYO" style="width:100%;height:165px;object-fit:cover;background:#e9e4d8"><div style="padding:18px;display:flex;flex:1;flex-direction:column;justify-content:space-between"><div><span class="overline">29 November 2026 · Tokyo</span><h2>Sebuah Gigi Spinosaurus dari Tokyo</h2><p>Wishlist fosil yang akhirnya terwujud, obrolan panjang dengan staff, dan satu spesimen istimewa untuk dibawa pulang.</p></div><span class="go">BUKA JURNAL ↗</span></div></a>
 <a class="entry-card" href="personal-experience-template.html"><div><span class="overline">Template · Siap digunakan</span><h2>Catatan pengalaman baru</h2><p>Halaman dasar untuk mendokumentasikan momen, foto, pengamatan, pertanyaan, riset, dan refleksi. Duplikasi halaman ini setiap kali ada pengalaman baru.</p></div><span class="go">BUKA TEMPLATE ↗</span></a>
 <a class="entry-card" href="personal-experience-example.html"><div><span class="overline">Contoh simulasi · Bukan pengalaman nyata</span><h2>Berhenti di depan fosil</h2><p>Contoh pengisian jurnal hipotetis untuk memperlihatkan bagaimana pengamatan bisa berkembang menjadi riset.</p></div><span class="go">LIHAT CONTOH ↗</span></a>
 </div></section>
 <div class="callout"><span class="tiny-label">CATATAN KECIL</span><p>Foto dan cerita milikmu adalah sumber utama jurnal ini. Kalau ada informasi yang belum diketahui, biarkan sebagai pertanyaan dulu—tidak perlu dipaksakan menjadi kesimpulan.</p></div>
-</main><footer class="footer"><span>FOSIL & CERITA · PERSONAL EXPERIENCE</span><span>Pengalaman nyata · rasa ingin tahu · riset</span></footer></div></body></html>
+</main><footer class="footer"><span>FOSIL & CERITA · PERSONAL EXPERIENCE</span><span>Pengalaman nyata · rasa ingin tahu · riset</span></footer></div><script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
+<script>
+(async function () {
+  for (const img of document.querySelectorAll("img[data-heic-src]")) {
+    try {
+      if (typeof window.heic2any !== "function") throw new Error("HEIC converter unavailable");
+      const response = await fetch(img.dataset.heicSrc);
+      if (!response.ok) throw new Error("Photo could not be loaded");
+      const converted = await window.heic2any({ blob: await response.blob(), toType: "image/jpeg", quality: 0.88 });
+      const jpeg = Array.isArray(converted) ? converted[0] : converted;
+      img.src = URL.createObjectURL(jpeg);
+    } catch (error) {
+      img.alt += " (Foto HEIC belum dapat ditampilkan di browser ini)";
+    }
+  }
+})();
+</script></body></html>
