@@ -23,11 +23,11 @@
 <p>Dan akhirnya, aku pulang membawa satu fosil yang sangat spesial: <strong>gigi Spinosaurus</strong>. Benda kecil, tetapi punya cerita perjalanan yang akan selalu kuingat.</p></section>
 <section class="section"><div class="section-head"><span class="section-num">02 / PHOTO LOG</span><h2>Tiga potongan kenangan</h2></div>
 <div class="fossil-gallery">
-<figure><div class="photo-frame"><img data-heic-src="images/Fosil%20Pribadi/IMG_3446.HEIC" alt="Foto pertama dari kunjungan ke Fossil Emporium & Museum TOKYO" loading="lazy"></div><p class="photo-status">Memuat foto…</p><figcaption>Dokumentasi kunjungan—satu potongan dari hari ketika wishlist ini akhirnya terwujud.</figcaption></figure>
-<figure><div class="photo-frame"><img data-heic-src="images/Fosil%20Pribadi/IMG_3447.HEIC" alt="Foto kedua dari koleksi fosil di Tokyo" loading="lazy"></div><p class="photo-status">Memuat foto…</p><figcaption>Suasana dan koleksi fosil yang membuatku ingin berlama-lama mengamati setiap display.</figcaption></figure>
-<figure><div class="photo-frame"><img data-heic-src="images/Fosil%20Pribadi/IMG_4549.HEIC" alt="Foto ketiga dari pengalaman membawa pulang fosil" loading="lazy"></div><p class="photo-status">Memuat foto…</p><figcaption>Kenangan visual dari kunjungan yang berakhir dengan satu fosil istimewa untuk dibawa pulang.</figcaption></figure>
+<figure><div class="photo-frame"><img src="images/Fosil%20Pribadi/IMG_3446.jpg" alt="Foto pertama dari kunjungan ke Fossil Emporium & Museum TOKYO" loading="lazy"></div><figcaption>Dokumentasi kunjungan—satu potongan dari hari ketika wishlist ini akhirnya terwujud.</figcaption></figure>
+<figure><div class="photo-frame"><img src="images/Fosil%20Pribadi/IMG_3447.jpg" alt="Foto kedua dari koleksi fosil di Tokyo" loading="lazy"></div><figcaption>Suasana dan koleksi fosil yang membuatku ingin berlama-lama mengamati setiap display.</figcaption></figure>
+<figure><div class="photo-frame"><img src="images/Fosil%20Pribadi/IMG_4549.jpg" alt="Foto ketiga dari pengalaman membawa pulang fosil" loading="lazy"></div><figcaption>Kenangan visual dari kunjungan yang berakhir dengan satu fosil istimewa untuk dibawa pulang.</figcaption></figure>
 </div>
-<p class="fossil-note">Foto asli disimpan dalam format HEIC di arsip repository. Untuk kompatibilitas browser, halaman mengubahnya sementara menjadi JPEG langsung di perangkat saat dibuka; file asli tidak diubah atau dikirim ke layanan konversi.</p></section>
+</section>
 <section class="section"><div class="section-head"><span class="section-num">03 / DEEPER RESEARCH</span><h2>Fakta menarik di balik fosil yang kulihat</h2></div>
 <div class="debate"><h3>Gigi Spinosaurus: bentuk yang punya fungsi</h3><p>Gigi Spinosaurus dan kerabat spinosaurid cenderung berbentuk kerucut, relatif halus, dan tidak memiliki tepi bergerigi seperti gigi pemotong pada banyak theropoda lain. Bentuk ini cocok untuk mencengkeram mangsa licin seperti ikan. Natural History Museum juga mencatat bahwa bentuk rahang dan giginya mendukung pola makan yang banyak melibatkan ikan.</p><p><a class="source-link" href="https://www.nhm.ac.uk/discover/dino-directory/spinosaurus.html" target="_blank" rel="noopener">Natural History Museum — Spinosaurus ↗</a></p></div>
 <div class="debate"><h3>Spinosaurus bukan sekadar “dinosaurus yang berenang”</h3><p>Gaya hidup Spinosaurus masih menjadi bahan diskusi ilmiah. Banyak bukti mendukung hubungan eratnya dengan lingkungan perairan dan pola makan piscivora (pemakan ikan), tetapi seberapa jauh ia mampu berenang dan berburu di bawah air masih diperdebatkan. Jadi, rekonstruksi Spinosaurus sebagai pemburu air sepenuhnya bukan sesuatu yang sudah final.</p><p><a class="source-link" href="https://doi.org/10.7554/eLife.80092" target="_blank" rel="noopener">Hone & Holtz (2022), eLife — Spinosaurus is not an aquatic dinosaur ↗</a> · <a class="source-link" href="https://www.nhm.ac.uk/discover/news/2022/march/spinosaurus-baryonyx-may-have-hunted-fish-underwater.html" target="_blank" rel="noopener">Natural History Museum — Spinosaurids and fish ↗</a></p></div>
@@ -44,25 +44,4 @@
 <div class="callout"><span class="tiny-label">STATUS JURNAL</span><p>Entri pengalaman nyata · 29 November 2026 · Riset awal ditambahkan · Identitas beberapa spesimen display dan provenance gigi masih terbuka untuk verifikasi.</p></div>
 <a class="source-link" href="personal-experience.html">← Kembali ke Personal Experience</a>
 </main><footer class="footer"><span>FOSIL & CERITA · PERSONAL EXPERIENCE</span><span>Tokyo · 29 November 2026</span></footer></div>
-<script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
-<script>
-(async function () {
-  const photos = document.querySelectorAll("img[data-heic-src]");
-  for (const img of photos) {
-    try {
-      if (typeof window.heic2any !== "function") throw new Error("HEIC converter unavailable");
-      const response = await fetch(img.dataset.heicSrc);
-      if (!response.ok) throw new Error("Photo could not be loaded");
-      const original = await response.blob();
-      const converted = await window.heic2any({ blob: original, toType: "image/jpeg", quality: 0.88 });
-      const jpeg = Array.isArray(converted) ? converted[0] : converted;
-      img.src = URL.createObjectURL(jpeg);
-      const status = img.parentElement.parentElement.querySelector(".photo-status");
-      if (status) status.textContent = "";
-    } catch (error) {
-      const status = img.parentElement.parentElement.querySelector(".photo-status");
-      if (status) status.textContent = "Foto HEIC belum dapat ditampilkan. File asli tetap tersimpan di folder images/Fosil Pribadi.";
-    }
-  }
-})();
-</script></body></html>
+</body></html>
