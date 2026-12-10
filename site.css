@@ -150,3 +150,17 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .clade-link-card{min-height:170px;border-color:#dedacd;box-shadow:0 3px 12px #3a40300a}
 @media(max-width:900px){.clade-cards{grid-template-columns:1fr 1fr}}
 @media(max-width:680px){.clade-cards{grid-template-columns:1fr}.clade-card{min-height:190px}.taxonomy-path{gap:5px}.taxonomy-path span,.taxonomy-path strong{font-size:9px;padding:6px 7px}}
+
+
+/* Homepage hero copy paired with the emblem artwork */
+.hero-intro{max-width:490px}
+.hero-intro .eyebrow{display:inline-block;font-size:9px;letter-spacing:.16em;line-height:1.6}
+.hero-lead{font:clamp(25px,3vw,37px)/1.18 var(--serif)!important;letter-spacing:-.025em;color:#f6f2e7!important;margin:23px 0 13px!important;max-width:440px}
+.hero-description{font-size:13px!important;line-height:1.75!important;color:#d2dbd0!important;max-width:420px;margin:0!important}
+.hero-meta{padding-top:18px;border-top:1px solid #ffffff2b}
+@media(max-width:680px){
+  .hero-intro{max-width:100%}
+  .hero-lead{font-size:29px!important;margin:17px 0 10px!important}
+  .hero-description{font-size:12px!important;line-height:1.65!important}
+  .hero-meta{padding-top:14px}
+}
