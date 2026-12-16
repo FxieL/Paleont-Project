@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+<title id="title">Growing with Dinosaurs: A Review of Dinosaur Reproduction and Ontogeny</title>
+<desc id="desc">Ilustrasi natural history seekor hadrosaur dewasa dan anak-anaknya di dekat sarang telur.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e9e2cf"/><stop offset="1" stop-color="#c9c6a8"/></linearGradient>
+ <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#71816a"/><stop offset="1" stop-color="#354a3d"/></linearGradient>
+ <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#56634c" opacity=".12"/><circle cx="16" cy="14" r=".8" fill="#56634c" opacity=".1"/></pattern>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/><rect x="22" y="22" width="756" height="756" rx="8" fill="none" stroke="#485b42" stroke-width="5"/><rect x="34" y="34" width="732" height="732" fill="url(#grain)"/>
+<path d="M35 455 Q180 370 340 445 T765 420 V765 H35Z" fill="url(#hill)"/>
+<path d="M35 515 Q190 450 350 505 T765 480" fill="none" stroke="#9ba17b" stroke-width="5" opacity=".65"/>
+<g fill="#53694e" opacity=".8"><path d="M45 570q35-85 65-100-15 55-5 95-15-48-35-65 4 50-25 70z"/><path d="M720 570q-30-75-60-100 12 55 3 95 15-48 35-65-4 50 22 70z"/></g>
+<g transform="translate(0 10)">
+ <path d="M75 512 Q88 435 166 390 Q231 354 322 384 Q371 400 393 449 L453 455 Q486 462 499 485 L480 505 Q443 519 404 512 Q376 565 316 575 L179 575 Q117 567 75 512Z" fill="#786d50" stroke="#3c4b3a" stroke-width="7"/>
+ <path d="M156 400 Q190 343 265 346 Q333 350 373 399 Q320 382 269 394 Q213 406 156 440Z" fill="#948664" stroke="#3c4b3a" stroke-width="7"/>
+ <path d="M445 460q25-10 48 2l-5 16q-28 9-48-1" fill="#786d50" stroke="#3c4b3a" stroke-width="5"/>
+ <circle cx="425" cy="446" r="8" fill="#242d25"/><path d="M465 492q17 7 30 0" fill="none" stroke="#29372d" stroke-width="4" stroke-linecap="round"/>
+ <path d="M150 553l-10 85m115-65-4 65m95-74 8 74" stroke="#3c4b3a" stroke-width="18" stroke-linecap="round"/>
+ <path d="M130 636h30m-25 0h-20m155 0h28m-18 0h-20m140 0h28" stroke="#29372d" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g fill="#d9cfad" stroke="#6c684f" stroke-width="5"><ellipse cx="335" cy="640" rx="47" ry="33"/><ellipse cx="420" cy="650" rx="44" ry="32"/><ellipse cx="505" cy="640" rx="45" ry="32"/></g>
+<g fill="#786d50" stroke="#3c4b3a" stroke-width="5"><path d="M300 614q-8-35 22-49 31-12 52 12l16 27-16 10-12-18-30-1-9 19z"/><path d="M420 621q-6-31 21-43 28-8 44 13l14 25-14 9-12-17-25-1-8 17z"/></g>
+<g fill="#3c4b3a"><circle cx="350" cy="584" r="4"/><circle cx="463" cy="593" r="4"/></g>
+<g fill="#f3efe5" font-family="Georgia,serif" text-anchor="middle"><text x="400" y="100" font-size="23" letter-spacing="5">CATATAN RISET · PALEONTOLOGI</text><text x="400" y="190" font-size="58" font-weight="bold">Growing with</text><text x="400" y="255" font-size="58" font-weight="bold">Dinosaurs</text><path d="M180 280H620" stroke="#f3efe5" stroke-width="2" opacity=".8"/><text x="400" y="322" font-size="22" font-style="italic">A Review of Dinosaur Reproduction</text><text x="400" y="351" font-size="22" font-style="italic">and Ontogeny</text></g>
+<text x="400" y="730" fill="#f3efe5" font-family="Arial,sans-serif" font-size="15" letter-spacing="4" text-anchor="middle">FOSIL &amp; CERITA</text>
+</svg>
