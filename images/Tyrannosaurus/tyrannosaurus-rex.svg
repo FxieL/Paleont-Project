@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="t d">
+<title id="t">Tyrannosaurus rex di lanskap Kapur Akhir</title><desc id="d">Ilustrasi vektor natural-history seekor Tyrannosaurus rex dengan tubuh besar, ekor panjang, lengan pendek, dan kepala kuat di tengah vegetasi purba.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d9d9c8"/><stop offset="1" stop-color="#b7c0a5"/></linearGradient>
+ <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#78836a"/><stop offset="1" stop-color="#354a3d"/></linearGradient>
+ <linearGradient id="hide" x2="0" y2="1"><stop stop-color="#9b8864"/><stop offset="1" stop-color="#594f3c"/></linearGradient>
+ <pattern id="speckle" width="32" height="28" patternUnits="userSpaceOnUse"><circle cx="7" cy="8" r="2" fill="#d1bd91" opacity=".45"/><circle cx="24" cy="19" r="1.5" fill="#2f3f32" opacity=".35"/></pattern>
+</defs>
+<rect width="1200" height="820" fill="url(#sky)"/>
+<circle cx="945" cy="145" r="83" fill="#eee8d5" opacity=".65"/>
+<path d="M0 440Q170 330 340 420T700 410T1200 380V820H0Z" fill="#9da48a"/>
+<path d="M0 530Q190 430 390 510T820 475T1200 490V820H0Z" fill="url(#ground)"/>
+<g fill="#53684e" opacity=".85"><path d="M35 540q-12-90 30-155 6 73 25 104-1-87 35-128 7 100 37 150l-12 65H38z"/><path d="M1060 515q-8-95 35-155 8 75 26 104 0-84 38-130 6 102 36 151l-12 67h-120z"/><path d="M880 450q-4-78 33-126 7 62 22 88 1-67 32-102 6 80 29 116l-10 46h-100z"/></g>
+<g opacity=".4" fill="#e4dfc9"><path d="M120 480q60-60 110-12-52-8-78 48z"/><path d="M1000 470q-55-62-108-15 50-8 76 48z"/></g>
+<!-- tail -->
+<path d="M540 455Q380 430 225 370Q145 338 75 347Q165 392 255 434Q380 493 532 520Z" fill="url(#hide)" stroke="#384538" stroke-width="10" stroke-linejoin="round"/>
+<path d="M95 351Q280 397 510 478" fill="none" stroke="#c0a77b" stroke-width="8" opacity=".55"/>
+<!-- body and neck -->
+<path d="M395 350Q455 270 585 267Q700 265 790 330Q845 370 858 433Q890 478 861 526Q828 572 738 582Q620 602 516 548Q440 514 402 452Q372 402 395 350Z" fill="url(#hide)" stroke="#344337" stroke-width="12"/>
+<path d="M395 350Q455 270 585 267Q700 265 790 330Q845 370 858 433Q890 478 861 526Q828 572 738 582Q620 602 516 548Q440 514 402 452Q372 402 395 350Z" fill="url(#speckle)"/>
+<path d="M745 350Q805 300 846 238Q871 196 923 190Q1000 180 1057 222Q1090 250 1082 291Q1074 331 1027 354L920 399Q855 423 812 403Z" fill="url(#hide)" stroke="#344337" stroke-width="12"/>
+<path d="M846 239Q871 196 923 190Q1000 180 1057 222Q1090 250 1082 291Q1074 331 1027 354L920 399Q855 423 812 403Z" fill="url(#speckle)"/>
+<!-- brow and eye -->
+<path d="M952 257Q983 231 1018 252" fill="none" stroke="#3a4032" stroke-width="18" stroke-linecap="round"/>
+<ellipse cx="1002" cy="270" rx="12" ry="9" fill="#d6bd82"/><circle cx="1005" cy="270" r="5" fill="#202a24"/>
+<!-- snout and mouth -->
+<path d="M1004 322Q1058 322 1081 294Q1091 325 1066 350Q1012 390 931 392Q895 391 867 374Q926 366 1004 322Z" fill="#514537" stroke="#344337" stroke-width="8"/>
+<path d="M908 370Q987 376 1068 331" fill="none" stroke="#d2b990" stroke-width="6"/>
+<g fill="#f0e4c9" stroke="#4a4034" stroke-width="2"><path d="M937 366l9 22 10-22z"/><path d="M965 358l8 22 11-24z"/><path d="M994 347l8 21 11-25z"/><path d="M1020 337l8 20 11-24z"/><path d="M1040 326l7 18 10-22z"/></g>
+<!-- arms -->
+<path d="M784 425Q817 432 829 457L812 478 788 463 774 480 758 468Q760 440 784 425Z" fill="#887657" stroke="#344337" stroke-width="8"/>
+<path d="M822 454l13 13m-31-4 11 14" stroke="#d4c09a" stroke-width="5" stroke-linecap="round"/>
+<!-- legs -->
+<path d="M520 535Q548 560 555 621L541 710Q532 742 495 752L440 752Q424 744 448 728L485 700 472 618Q462 568 466 548Z" fill="#79684d" stroke="#344337" stroke-width="12"/>
+<path d="M720 561Q754 581 760 639L785 713Q797 741 768 753L699 751Q681 743 710 724L731 704 685 634Q661 591 672 567Z" fill="#79684d" stroke="#344337" stroke-width="12"/>
+<path d="M443 750q-40 15-70 5-15-7 2-18l59-17 65 9q13 16-7 23z" fill="#4a4939" stroke="#344337" stroke-width="8"/>
+<path d="M704 750q-35 16-68 5-15-8 2-18l61-16 68 9q12 16-8 23z" fill="#4a4939" stroke="#344337" stroke-width="8"/>
+<g stroke="#c9b58d" stroke-width="5" stroke-linecap="round"><path d="M402 742l-7 12m30-14-3 14m320-12-5 13m31-12-2 13"/></g>
+<!-- subtle skin creases -->
+<g fill="none" stroke="#3e4838" stroke-width="5" opacity=".55"><path d="M570 314q-18 32-8 60m52-77q-15 28-7 52m64-43q-12 29-2 48m70 1q-9 25 5 43m-277 51q24 21 48 22m170 83q24 10 48 5"/></g>
+<!-- foreground stones and plants -->
+<g fill="#c2b99c" opacity=".8"><ellipse cx="175" cy="675" rx="80" ry="18"/><ellipse cx="950" cy="700" rx="92" ry="20"/><ellipse cx="1080" cy="640" rx="42" ry="12"/></g>
+<g fill="#354a3d"><path d="M120 700q-4-65 26-105 4 54 24 76-1-54 29-84 3 71 27 104l-8 18z"/><path d="M1030 715q-4-62 24-97 4 51 20 72 0-52 28-80 5 68 23 99l-8 18z"/></g>
+<rect x="24" y="24" width="1152" height="772" rx="8" fill="none" stroke="#f3efe5" stroke-width="5" opacity=".85"/>
+</svg>
